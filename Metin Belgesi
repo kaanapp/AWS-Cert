@@ -1,0 +1,31 @@
+AWS Hizmetlerinde ağ gecikmesini azaltan servis -> Amazon CloudFront
+AWS DynamoDB -> NoSQL database bir veritabanıdır
+En düşük maliyetli Amazon S3 storage class -> S3 Glacier Deep Archieve
+AWS EFS -> AWS Elastic File System
+Edge Location -> kullanıcı verilerini hızlı ileten veri merkezi
+DoS atakları farklı kaynaklardan GELMEZ
+AWS Organizations Service amacı -> birden fazla AWS hesabını yönetmeye yarar
+Uygulama bileşenleri arasında mesaj alışverişi -> AWS Simple Queue Service
+AWS Cloud'unda veritabanı ve storageların korunması AWS sorumluluğundadır.
+Text chatbots kurmak için -> Amazon Lex
+AWS Organizations'taki tüm hesaplar tek ödeme yapabilir.
+Büyük organizasyonlar ve kuruluşlar için ideal DB -> Amazon Aurora
+AWS CloudWatch -> kaynakları monitorize etmeye ve uyarıları konfigüre etmeye yarar
+AWS Shield -> Dos ve DDoS ataklarından korur
+AWS Web Application Firewall network trafiğini bloklayabilir.
+Veri kriptolama ve çözme için kullanılan amazon servisi AWS Key Management Service (AWS KMS)
+AWS Elastic Block Store snapshot ile anlık data backup'ı alınabilir.
+AWS Snowmobile -> Cloud içinde ve dışında petabayt seviyesinde veri aktarımı sağlar
+AWS Cost Explorer -> AWS ücretini görüntüler ve yönetir.
+Server'a gerek duymadan kod çalıştırmaya yarayan servis -> AWS Lambda
+AWS Cloud'undaki müşteri verileri ve platform yönetiminden müşteriler sorumludur.
+Uygulama değişikliklerinde historik veri tutulmasını sağlayan servis -> AWS Quantum Ledger Database
+AWS DynamoDB Accelerator ile okuma zamanlı non-relational veri sağlar
+Tüm kullanıcı aktivitelerini izlemek için -> AWS Cloud Trail
+AWS Marketplace ile yazılım listelenebilir ve satılabilir.
+AWS SageMaker -> Makine Öğrenmesinin karmaşıklığını ve geliştirme zamanını azaltır.
+AWS CloudFormation kaynaklarını,template kullanarak var olan ortamı artırmaya yarar. Mesela birden fazla aynı olan test ortamı.
+VPC FlowLogs -> , kullanıcıların VPC'lerindeki ağ arayüzlerine akan IP trafiği hakkında bilgi yakalamalarını sağlayarak Amazon EC2 örnekleri arasındaki ağ bağlantısının sorun giderilmesine yardımcı olur.
+AWS Migration Hub -> birden fazla AWS ve ortak çözümünde uygulama geçişlerinin ilerlemesini izlemek için tek bir yer sağlayan bir hizmettir
+Amazon Athena->  kullanıcıların Amazon S3'te depolanan verilerde SQL sorgularını çalıştırmasına izin veren sunucusuz etkileşimli bir sorgu hizmetidir. Sunucuların tedarik edilmesini, yapılandırılmasını veya yönetilmesini gerektirmediği için büyük veri kümeleri üzerindeki ad-hoc sorguları için idealdir. Kullanıcılar, taranan veri miktarına bağlı olarak çalıştırdıkları sorguları yalnızca öderler.
+
